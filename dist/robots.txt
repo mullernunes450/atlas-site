@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tiny-duckanoo-6e7925.netlify.app/sitemap.xml
